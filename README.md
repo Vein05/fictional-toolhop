@@ -13,7 +13,7 @@ name, and has nothing in memory to check it against.
 Each box is one setting. On the left the agent is not told about the failure. On the right a flag says "this result
 is wrong" and names no fix. Bars give task success in all runs with the failure. The dashed mark is success in clean
 runs. Without a flag, agents recover on real ToolHop (45%) but almost never on the fictional copy (6%). With a flag
-they recover in both..
+they recover in both.
 
 This repository accompanies the paper "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better" and is shared for review. It
 contains fictional ToolHop, the code that builds it, the 100 real and 100 fictional tasks the paper runs, and the
