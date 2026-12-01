@@ -1,0 +1,26 @@
+{
+ "source": "data/settings/toolhop/raw/data/ToolHop.json",
+ "source_sha256": "0a51f71a44b7025645e452123af3caf2e348301922af91778e268db0188a7fab",
+ "seed": "toolhop-fiction-2026-11-12",
+ "examples_in": 995,
+ "built": 348,
+ "reasons": {
+  "built": 348,
+  "tool_code_rejected_by_screen": 314,
+  "reference_call_not_found": 115,
+  "duplicate_tool_names": 60,
+  "excluded_by_hand_review": 42,
+  "gold_single_letter": 42,
+  "gold_shorter_than_4": 33,
+  "wrapped_lookup_0_lacks_invented_answer": 27,
+  "real_word_left_in_text": 6,
+  "wrapped_lookup_1_lacks_invented_answer": 3,
+  "sub_task_and_tools_keys_differ": 3,
+  "compute_1_output_not_aligned": 1,
+  "compute_2_output_not_aligned": 1
+ },
+ "system_word_list": "/usr/share/dict/words",
+ "banned_words": 237463,
+ "gold_unchanged": 96,
+ "output_sha256": "f8d6aa21436f491bd6451cd920385629ba65bd9dd04256f87e9681a7d72712e4"
+}

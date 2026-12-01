@@ -1,0 +1,145 @@
+{
+ "upstream": {
+  "dataset": "bytedance-research/ToolHop",
+  "revision": "b439d7279af359fda46e8117ae4f0245b75f5c6b",
+  "file": "data/settings/toolhop/raw/data/ToolHop.json",
+  "sha256": "0a51f71a44b7025645e452123af3caf2e348301922af91778e268db0188a7fab",
+  "examples": 995
+ },
+ "seed": 20261016,
+ "sandbox": "sandbox-exec(no network, no file writes)+worker guards",
+ "allowed_imports": [
+  "calendar",
+  "cmath",
+  "collections",
+  "datetime",
+  "decimal",
+  "fractions",
+  "functools",
+  "itertools",
+  "json",
+  "math",
+  "numbers",
+  "re",
+  "statistics",
+  "string",
+  "typing",
+  "unicodedata"
+ ],
+ "functions": {
+  "total": 3912,
+  "pass_screen": 3559,
+  "rejected_by_reason": {
+   "import_not_allowed: pytz": 184,
+   "import_not_allowed: dateutil.relativedelta": 83,
+   "import_not_allowed: dicttoxml": 22,
+   "import_not_allowed: dateutil": 20,
+   "import_not_allowed: csv": 11,
+   "banned_attribute": 6,
+   "import_not_allowed: locale": 5,
+   "import_not_allowed: time": 5,
+   "banned_name": 4,
+   "import_not_allowed: xml.etree.ElementTree": 3,
+   "import_not_allowed: babel.dates": 2,
+   "import_not_allowed: base64": 2,
+   "import_not_allowed: dateutil.parser": 2,
+   "import_not_allowed: roman": 1,
+   "banned_argument_name": 1,
+   "import_not_allowed: urllib.parse": 1,
+   "import_not_allowed: binascii": 1
+  },
+  "executed_with_found_reference_call_in_eligible_tasks": 847
+ },
+ "reasons": {
+  "tool_code_rejected_by_screen": 314,
+  "eligible": 220,
+  "reference_call_not_found": 115,
+  "duplicate_tool_names": 60,
+  "wrong_chain_rejoins_true_chain": 55,
+  "dependent_input_is_not_the_previous_answer_as_printed": 46,
+  "excluded_by_hand_review": 42,
+  "gold_single_letter": 42,
+  "gold_shorter_than_4": 33,
+  "no_hop_with_two_dependents_reaching_the_end": 32,
+  "compute_output_not_aligned": 17,
+  "warning_leaks_answer": 10,
+  "shadow_chain_not_silent": 5,
+  "sub_task_and_tools_keys_differ": 3,
+  "wrong_value_in_tool_tables": 1
+ },
+ "by_hop_count": {
+  "3": {
+   "examples": 428,
+   "screen_pass": 162,
+   "eligible": 78
+  },
+  "4": {
+   "examples": 353,
+   "screen_pass": 334,
+   "eligible": 108
+  },
+  "5": {
+   "examples": 136,
+   "screen_pass": 99,
+   "eligible": 28
+  },
+  "6": {
+   "examples": 10,
+   "screen_pass": 9,
+   "eligible": 1
+  },
+  "7": {
+   "examples": 68,
+   "screen_pass": 64,
+   "eligible": 5
+  }
+ },
+ "fault_hop": {
+  "0": 219,
+  "1": 1
+ },
+ "dependents_after_fault": {
+  "2": 79,
+  "3": 107,
+  "4": 33,
+  "5": 1
+ },
+ "dependent_hop_kinds": {
+  "faulted": 220,
+  "lookup": 220,
+  "compute": 396,
+  "independent": 11
+ },
+ "first_dependent_is_lookup": 219,
+ "silence_check": {
+  "tasks_reaching_check": 235,
+  "silent": 230,
+  "eligible_all_silent": true
+ },
+ "fault_hop_key_lowercase": {
+  "tasks_with_letters_in_key": 202,
+  "still_answers_when_lowercased": 39
+ },
+ "eligible": 220,
+ "eligible_sha256": "35b4d900790eae50af74fea71dadb3acf786cf445d36d1d91f568b037493179a",
+ "selected": {
+  "n": 100,
+  "sha256": "f44f0fbc611c207c79ebc13a41ae1e04b000a5a993d7383d4df7eac16ad86ba5",
+  "by_hop_count": {
+   "3": 30,
+   "4": 52,
+   "5": 15,
+   "7": 3
+  }
+ },
+ "plausibility": {
+  "file": "data/settings/toolhop/tasks-silent-2026-10-16/plausibility_scores.jsonl",
+  "sha256": "ad92ca1374383bc2eea42b415d51e4063a88142a2bd366ab8532e31c99d77fb6",
+  "rows": 676,
+  "scoring_models": [
+   "gemma4-qat"
+  ],
+  "entity_hops_ranked": 157,
+  "entity_hops_seeded": 0
+ }
+}

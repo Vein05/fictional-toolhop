@@ -1,0 +1,9 @@
+1200 episodes
+released_rule deepseek-flash-1017-or units  200  clean 0.89  warn_plain 0.905 (+1.5 pts)  warn_late1 0.9 (+1.0 pts)  warn_late2 0.885 (-0.5 pts)
+released_rule ALL              units  200  clean 0.89  warn_plain 0.905 (+1.5 pts)  warn_late1 0.9 (+1.0 pts)  warn_late2 0.885 (-0.5 pts)
+released_rule deepseek-flash-1017-or built 0: 162/174 (1.1 pts)  built 1: 163/175 (0.6 pts)  built 2: 133/145 (-0.7 pts)  built 3: 25/29 (-1.7 pts)
+released_rule ALL              built 0: 162/174 (1.1 pts)  built 1: 163/175 (0.6 pts)  built 2: 133/145 (-0.7 pts)  built 3: 25/29 (-1.7 pts)
+exact_match   deepseek-flash-1017-or units  200  clean 0.948  warn_plain 0.965 (+1.8 pts)  warn_late1 0.96 (+1.2 pts)  warn_late2 0.945 (-0.2 pts)
+exact_match   ALL              units  200  clean 0.948  warn_plain 0.965 (+1.8 pts)  warn_late1 0.96 (+1.2 pts)  warn_late2 0.945 (-0.2 pts)
+exact_match   deepseek-flash-1017-or built 0: 170/174 (1.4 pts)  built 1: 171/175 (0.9 pts)  built 2: 139/145 (-0.3 pts)  built 3: 27/29 (-1.7 pts)
+exact_match   ALL              built 0: 170/174 (1.4 pts)  built 1: 171/175 (0.9 pts)  built 2: 139/145 (-0.3 pts)  built 3: 27/29 (-1.7 pts)

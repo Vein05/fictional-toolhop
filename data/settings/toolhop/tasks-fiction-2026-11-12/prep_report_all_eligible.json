@@ -1,0 +1,110 @@
+{
+ "upstream": {
+  "dataset": "bytedance-research/ToolHop",
+  "revision": "b439d7279af359fda46e8117ae4f0245b75f5c6b",
+  "file": "ToolHop-fiction.json",
+  "sha256": "f8d6aa21436f491bd6451cd920385629ba65bd9dd04256f87e9681a7d72712e4",
+  "examples": 348
+ },
+ "seed": 20261016,
+ "sandbox": "sandbox-exec(no network, no file writes)+worker guards",
+ "allowed_imports": [
+  "calendar",
+  "cmath",
+  "collections",
+  "datetime",
+  "decimal",
+  "fractions",
+  "functools",
+  "itertools",
+  "json",
+  "math",
+  "numbers",
+  "re",
+  "statistics",
+  "string",
+  "typing",
+  "unicodedata"
+ ],
+ "functions": {
+  "total": 1390,
+  "pass_screen": 1390,
+  "rejected_by_reason": {},
+  "executed_with_found_reference_call_in_eligible_tasks": 792
+ },
+ "reasons": {
+  "eligible": 198,
+  "no_hop_with_two_dependents_reaching_the_end": 96,
+  "dependent_input_is_not_the_previous_answer_as_printed": 20,
+  "warning_leaks_answer": 11,
+  "compute_output_not_aligned": 11,
+  "wrong_chain_rejoins_true_chain": 9,
+  "shadow_chain_not_silent": 3
+ },
+ "by_hop_count": {
+  "3": {
+   "examples": 100,
+   "screen_pass": 100,
+   "eligible": 60
+  },
+  "4": {
+   "examples": 178,
+   "screen_pass": 178,
+   "eligible": 93
+  },
+  "5": {
+   "examples": 53,
+   "screen_pass": 53,
+   "eligible": 35
+  },
+  "6": {
+   "examples": 6,
+   "screen_pass": 6,
+   "eligible": 5
+  },
+  "7": {
+   "examples": 11,
+   "screen_pass": 11,
+   "eligible": 5
+  }
+ },
+ "fault_hop": {
+  "0": 198
+ },
+ "dependents_after_fault": {
+  "3": 99,
+  "2": 60,
+  "4": 34,
+  "5": 5
+ },
+ "dependent_hop_kinds": {
+  "faulted": 198,
+  "lookup": 199,
+  "compute": 379,
+  "independent": 16
+ },
+ "first_dependent_is_lookup": 198,
+ "silence_check": {
+  "tasks_reaching_check": 212,
+  "silent": 209,
+  "eligible_all_silent": true
+ },
+ "fault_hop_key_lowercase": {
+  "tasks_with_letters_in_key": 183,
+  "still_answers_when_lowercased": 36
+ },
+ "eligible": 198,
+ "eligible_sha256": "be9931a5aa6dbc07df683031d6d3895e90148a24fe7766bbd6e38777691c29a2",
+ "selected": {
+  "n": 198,
+  "sha256": "be9931a5aa6dbc07df683031d6d3895e90148a24fe7766bbd6e38777691c29a2",
+  "by_hop_count": {
+   "4": 93,
+   "3": 60,
+   "5": 35,
+   "7": 5,
+   "6": 5
+  }
+ },
+ "plausibility": null
+}

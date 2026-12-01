@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/settings/toolhop/raw/
+.DS_Store

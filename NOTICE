@@ -1,0 +1,16 @@
+This repository contains material derived from ToolHop.
+
+ToolHop: A Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use
+Junjie Ye, Zhengyin Du, Xuesong Yao, Weijian Lin, Yufei Xu, Zehui Chen, Zaiyuan Wang, Sining Zhu, Zhiheng Xi,
+Siyu Yuan, Tao Gui, Qi Zhang, Xuanjing Huang, Jiecao Chen. ACL 2025.
+https://aclanthology.org/2025.acl-long.150/
+Dataset: https://huggingface.co/datasets/bytedance-research/ToolHop (revision b439d7279af359fda46e8117ae4f0245b75f5c6b)
+
+ToolHop's data is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/. ToolHop's code, including the tool functions embedded in its examples,
+is licensed under the Apache License, Version 2.0, https://www.apache.org/licenses/LICENSE-2.0.
+
+Changes made here: questions, sub-questions, hop values, tool descriptions and reference outputs were rewritten
+into an invented world (names replaced by invented words, years shifted), lookup tools were wrapped so that they
+answer in the invented world, gold answers were recomputed, and silent failures, wrong values and backup tools were
+added to build the tasks. The run records contain these tasks and the tool outputs served during the runs.
