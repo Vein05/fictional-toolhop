@@ -8,9 +8,7 @@ Fictional ToolHop separates them. Every ToolHop example is rewritten into an inv
 shifted years, and the tools answer in that world. The agent asks for the star of *Rerk in a Kround*, gets a wrong
 name, and has nothing in memory to check it against.
 
-<p align="center">
-  <img src="assets/overview.png" alt="Success after a silent tool failure, with and without a flag, on real ToolHop, fictional ToolHop, ALFWorld and search" width="820">
-</p>
+![Success after a silent tool failure, with and without a flag, on real ToolHop, fictional ToolHop, ALFWorld and search](assets/overview.png)
 
 Each box is one setting. On the left the agent is not told about the failure. On the right a flag says "this result
 is wrong" and names no fix. Bars give task success in all runs with the failure. The dashed mark is success in clean
