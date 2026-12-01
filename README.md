@@ -15,7 +15,7 @@ is wrong" and names no fix. Bars give task success in all runs with the failure.
 runs. Without a flag, agents recover on real ToolHop (45%) but almost never on the fictional copy (6%). With a flag
 they recover in both. Agent icon: Streamline (CC BY 4.0).
 
-This repository accompanies the paper "LLM Agents Recover from Silent Tool Failures" and is shared for review. It
+This repository accompanies the paper "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better" and is shared for review. It
 contains fictional ToolHop, the code that builds it, the 100 real and 100 fictional tasks the paper runs, and the
 record of every ToolHop run the paper reports. The records of the other settings (ALFWorld, the search agent and
 ToolMaze) will be released with the final version.
