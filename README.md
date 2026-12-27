@@ -16,8 +16,8 @@ runs. Without a flag, agents recover on real ToolHop (45%) but almost never on t
 they recover in both.
 
 This repository accompanies the paper "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better" and is shared for review. It
-contains fictional ToolHop, the code that builds it, the 100 real and 100 fictional tasks the paper runs, and the
-record of every ToolHop run the paper reports. The records of the other settings (ALFWorld, the search agent and
+contains fictional ToolHop, the code that builds it, the 100 real and 100 fictional tasks the paper runs, the 74 tasks
+run with the same wrong value in both worlds, and the record of every ToolHop run the paper reports. The records of the other settings (ALFWorld, the search agent and
 ToolMaze) will be released with the final version.
 
 ## Running it
@@ -92,6 +92,9 @@ arguments and the arithmetic are the same in both worlds. Only the facts change.
 | `data/settings/toolhop/fiction-2026-11-12/` | fictional ToolHop in ToolHop's own format, and its build report |
 | `data/settings/toolhop/tasks-silent-2026-10-16/` | the 100 real tasks (`tasks.json`), their build report, and the October runs on them |
 | `data/settings/toolhop/tasks-fiction-2026-11-12/` | the 100 fictional tasks (`tasks.json`) and their build report |
+| `recgap/settings/toolhop/matched.py` | builds the matched tasks: each fictional twin gets the real task's own wrong values, mapped into the fictional world |
+| `data/settings/toolhop/tasks-matched-2026-12-20/` | the 74 matched tasks in both worlds (`real/tasks.json`, `fictional/tasks.json`, same ids and order) and the build report, which lists the 12 of 86 paired tasks dropped and why |
+| `data/settings/toolhop/matched-<world>-<model>-2026-12-20/` | December runs on the matched tasks, with the same wrong value in both worlds |
 | `data/settings/toolhop/core-<condition>-<model>-<date>/` | November runs on real ToolHop |
 | `data/settings/toolhop/fiction-<condition>-<model>-<date>/` | November runs on fictional ToolHop |
 | `data/settings/toolhop/notools-*/` | models asked each question with no tools, to see what they answer from memory |
@@ -101,6 +104,11 @@ The condition in a folder name is a backup condition (`named`, `hidden`, `multic
 message type: `pointer` (points to the backup tool without saying anything is wrong), `review` (asks the agent to check), `nofix-user`
 (the flag sent as a user message), `late` (the flag arrives some turns later) and `baseline` (clean runs made the same
 day).
+
+The December `matched-*-deepseek-flash-1017-or-*` runs were answered by DeepSeek V4.1 Flash 1214, not 1017: the
+provider had switched models without an error. The folder names and the ledgers' `model` field say 1017; each reply's
+`response_model` gives the model that answered. The four `core-*-deepseek-v4-pro-0813-or-2026-11-11` folders are an
+unfinished set of runs that the paper does not report.
 
 Each `tasks.json` entry holds the question, the gold answer, every hop with its tool schema and reference call, the
 hop that fails, the wrong value for each hop, and the results of the offline checks. The real tasks come from
@@ -140,4 +148,5 @@ Fictional ToolHop, the tasks and the run records are derived from ToolHop (Junji
 Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use", ACL 2025,
 https://aclanthology.org/2025.acl-long.150/; data at https://huggingface.co/datasets/bytedance-research/ToolHop).
 ToolHop's data is CC BY 4.0 and its code, including the tool functions inside each example, is Apache 2.0. `NOTICE`
-lists what we changed. The licence for this repository's own code will be added with the public release.
+lists what we changed. Our own code, in `recgap/`, is under
+the MIT License (`LICENSE`). It does not cover the ToolHop material in `data/`, which keeps the licences above.

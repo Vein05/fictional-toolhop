@@ -1,0 +1,113 @@
+{
+ "matching_tasks": 86,
+ "kept": 74,
+ "reasons": {
+  "kept": 74,
+  "wrong_chain_rejoins_true_chain": 8,
+  "invented_year_in_the_future": 2,
+  "fault_or_dependents_differ_between_worlds": 1,
+  "part_of_a_real_name_left": 1
+ },
+ "dropped": [
+  {
+   "task_id": "toolhop-93",
+   "chosen": {
+    "0": "Mugath the Peskfeaxprai",
+    "1": "Toncavis Storksha"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-278",
+   "chosen": {
+    "0": "Lousthor Tratelvea",
+    "1": "Zaxcusk Krolzher"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-405",
+   "chosen": {
+    "0": "Vax Zeas Kouve",
+    "1": "2027"
+   },
+   "why": "invented_year_in_the_future"
+  },
+  {
+   "task_id": "toolhop-422",
+   "chosen": {
+    "0": "Cyprour Grerzaixtynd Bryrktitrai",
+    "1": "2045"
+   },
+   "why": "invented_year_in_the_future"
+  },
+  {
+   "task_id": "toolhop-458",
+   "chosen": {
+    "0": "Brounthun Thyrfear",
+    "1": "Krouth Broskthar Vraindpildax"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-556",
+   "chosen": {
+    "0": "The Trundra and Me",
+    "1": "Grulbor"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-689",
+   "chosen": {
+    "0": "Pexstu Meastound",
+    "1": "Soskpe Zezhamkra"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-767",
+   "chosen": {
+    "0": "Welnath Balamtrea Pexdupa Masvrosjail",
+    "1": "2016"
+   },
+   "why": "fault_or_dependents_differ_between_worlds"
+  },
+  {
+   "task_id": "toolhop-888",
+   "chosen": {
+    "0": "Gazhork Rendbre",
+    "1": "Demuth Hamlun"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-907",
+   "chosen": {
+    "0": "Toultri Stindrasktea",
+    "1": "Beromzhyt Ruxsor"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  },
+  {
+   "task_id": "toolhop-939",
+   "chosen": {
+    "0": "Prenbra Cedrokir",
+    "1": "Pripron Tair-shek"
+   },
+   "why": "part_of_a_real_name_left"
+  },
+  {
+   "task_id": "toolhop-940",
+   "chosen": {
+    "0": "Vreal Zharfeax",
+    "1": "Zhurkvyntra Rysk-Vrumdron"
+   },
+   "why": "wrong_chain_rejoins_true_chain"
+  }
+ ],
+ "sha256": {
+  "real": "e209a52c4a858418dc0c844c769d288e73539632e9d7b9c9495a373e15f4e62b",
+  "fictional": "caa208f27accd09296afe42eea560351caeccb3f5d222698fd94cb84ff334b8e"
+ }
+}

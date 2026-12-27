@@ -172,9 +172,21 @@ def checks(task: Mapping[str, Any]) -> dict[str, Any]:
     return {"ok": not reasons, "reasons": reasons, "silence": silence, "leaks": leaks}
 
 
-def prepare_example(e: Mapping[str, Any], pools: Mapping[str, Any], seed: int) -> tuple[dict[str, Any] | None, str | None,
-                                                                                         dict[str, Any]]:
-    """Return (task, None, info) or (None, reason, info)."""
+def prepare_example(e: Mapping[str, Any], pools: Mapping[str, Any], seed: int,
+                    chosen: Mapping[int, str] | None = None) -> tuple[dict[str, Any] | None, str | None, dict[str, Any]]:
+    """Return (task, None, info) or (None, reason, info).
+
+    ``chosen`` (2026-12-20, ``matched.py``): hop index -> wrong value for the faulted hop and the lookup hops, used
+    instead of a drawn value. Every check stays the same; there is no second attempt."""
+
+    def pick(j: int, answer: str, question: str, kind: str, rng: Any, avoid: Sequence[str]) -> str | None:
+        if chosen is None:
+            return chain.wrong_value(answer, question, kind, rng, pools, str(e["id"]), avoid)
+        w = chosen.get(j)
+        clash = w is None or any(x and (chain.contains(w, x) or chain.contains(x, w) or chain.canon(x) == chain.canon(w))
+                                 for x in avoid)
+        return None if clash else w
+
     info: dict[str, Any] = {"id": str(e["id"]), "n_hops": len(e["sub_task"])}
     why = structural_reason(e)
     if why:
@@ -202,10 +214,10 @@ def prepare_example(e: Mapping[str, Any], pools: Mapping[str, Any], seed: int) -
     avoid_base = [e["question"], *subq, *answers] + [c for a in answers for c in chain.forms(a)]
     sources_text = "\n".join(e["functions"])
     last_reason = "no_wrong_value"
-    for attempt in range(N_WRONG_ATTEMPTS):
+    for attempt in range(N_WRONG_ATTEMPTS if chosen is None else 1):
         rng = chain._rng(str(e["id"]), k, attempt, seed)
         kind_k = chain.value_kind(answers[k], subq[k])
-        wk = chain.wrong_value(answers[k], subq[k], kind_k, rng, pools, str(e["id"]), avoid_base)
+        wk = pick(k, answers[k], subq[k], kind_k, rng, avoid_base)
         if wk is None:
             last_reason = f"no_wrong_value_for_kind_{kind_k}"
             break
@@ -240,8 +252,7 @@ def prepare_example(e: Mapping[str, Any], pools: Mapping[str, Any], seed: int) -
                     break
             else:
                 kind_j = chain.value_kind(h["answer"], h["question"])
-                wj = chain.wrong_value(h["answer"], h["question"], kind_j, chain._rng(str(e["id"]), j, attempt, seed),
-                                       pools, str(e["id"]), used)
+                wj = pick(j, h["answer"], h["question"], kind_j, chain._rng(str(e["id"]), j, attempt, seed), used)
                 if wj is None:
                     ok, last_reason = False, f"no_wrong_value_for_kind_{kind_j}"
                     break
