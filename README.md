@@ -15,10 +15,10 @@ is wrong" and names no fix. Bars give task success in all runs with the failure.
 runs. Without a flag, agents recover on real ToolHop (45%) but almost never on the fictional copy (6%). With a flag
 they recover in both.
 
-This repository accompanies the paper "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better" and is shared for review. It
+This repository accompanies the paper "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better". It
 contains fictional ToolHop, the code that builds it, the 100 real and 100 fictional tasks the paper runs, the 74 tasks
 run with the same wrong value in both worlds, and the record of every ToolHop run the paper reports. The records of the other settings (ALFWorld, the search agent and
-ToolMaze) will be released with the final version.
+ToolMaze) are not in this repository.
 
 ## Running it
 
